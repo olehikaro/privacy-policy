@@ -1,12 +1,20 @@
 # Privacy Policy
 
-**3D Geometry: Photo to Model** built this app as a Free app. This SERVICE is provided at no cost and is intended for use as is.
+**3D Geometry: Photo to Model** is a freemium application (free with ads and an optional one-time PRO upgrade) intended for use as is.
 
-This page is used to inform visitors regarding policies with the collection, use, and disclosure of Personal Information if anyone decided to use this Service.
+This page informs visitors regarding policies with the collection, use, and disclosure of Personal Information if anyone decides to use this Service.
 
 ### Information Collection and Use
 
-The application performs local processing of images on your device to create 3D models. We do not collect, store, or share your photos, personal data, or device information on external servers.
+All 3D model generation and image recognition run locally on your device; your photos are never uploaded to external servers.
+
+### Advertising (Google AdMob)
+
+The free version displays ads served by Google AdMob, which may collect device identifiers (such as the Advertising ID) and ad interaction data in accordance with Google's Privacy Policy (https://policies.google.com/privacy). In EEA/UK regions, consent is requested via Google UMP.
+
+### In-App Purchases (Google Play Billing)
+
+Optional one-time PRO upgrades (`pro_lifetime`) are processed securely by Google Play Billing (https://play.google.com/about/play-terms/), which stores purchase history to restore PRO access across installs.
 
 ### Log Data
 
@@ -20,7 +28,7 @@ We value your trust in providing us your Personal Information, thus we are striv
 
 We may update our Privacy Policy from time to time. Thus, you are advised to review this page periodically for any changes. We will notify you of any changes by posting the new Privacy Policy on this page.
 
-This policy is effective as of 2026-09-23.
+This policy is effective as of 2026-12-04.
 
 ### Contact Us
 
